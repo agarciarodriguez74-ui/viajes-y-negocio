@@ -1,3 +1,4 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 [build]
-  publish = "."
+  command = "if [ \"$SITE_NAME\" = viajes-y-negocio ]; then mkdir -p netlify-public && cp -r assets anadeviaje viajes negocio *.html _redirects netlify-public/; else python3 netlify_build.py; fi"
+  publish = "netlify-public"
