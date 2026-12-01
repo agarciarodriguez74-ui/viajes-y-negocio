@@ -1,0 +1,10 @@
+/viajes /viajes.html 200!
+/negocio /negocio.html 200!
+/ana/viajes /anadeviaje/viajes/index.html 200!
+/ana/negocio /anadeviaje/negocio/index.html 200!
+/nilo/viajes /nilo-viajes.html 200!
+/nilo/negocio /nilo-negocio.html 200!
+/nilo/assets/* /assets/:splat 200
+/nilo/nilo-viajes.html /nilo/viajes 302
+/viajes/assets/* /assets/:splat 200
+/negocio/assets/* /assets/:splat 200
